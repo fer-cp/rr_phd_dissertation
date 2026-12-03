@@ -12,6 +12,7 @@ for the computation of _p_-values. Once this has been run, Manhattan plots can b
 R packages used:
 * coga (for the generalised _F_ distribution);
 * qqman (Manhattan and QQ plots);
-* data.table (fast and efficient reading and writing of external files).
+* data.table (fast and efficient reading and writing of external files);
+* reticulate (calling Python from R).
 
 
