@@ -6,7 +6,7 @@ Reproducible research material for Chapter 4 of my PhD dissetation, whose conten
 >
 >https://arxiv.org/abs/2501.02403v1
 >
->(last updated: 2025)
+>(last updated: 2025).
 
 Joint work with:
 * [Dominic Edelmann](https://www.dkfz.de/en/biostatistics/staff/edelmann.html), DKFZ, Heidelberg, Germany;
