@@ -8,6 +8,13 @@ Reproducible research material for Chapter 3 of my PhD dissetation, whose conten
 >
 >(last updated: 2023).
 
+The final version of this article (2026) is available at:
+>
+>https://doi.org/10.1002/bimj.70150
+>
+>https://arxiv.org/abs/2012.05285v3
+
+
 Joint work with:
 * [Javier Costas](http://xeneticapsiquiatrica.narede.gl/psychiatric-genetics/group-leader.html), IDIS, Santiago de Compostela, Spain;
 * [Dominic Edelmann](https://www.dkfz.de/en/biostatistics/staff/edelmann.html), DKFZ, Heidelberg, Germany;
