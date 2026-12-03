@@ -13,6 +13,7 @@ R packages used:
 * coga (for the generalised _F_ distribution);
 * qqman (Manhattan and QQ plots);
 * data.table (fast and efficient reading and writing of external files);
-* reticulate (calling Python from R).
+* reticulate (calling Python from R);
+* AssocTests (for the competing method _nmax3_).
 
 
