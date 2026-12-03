@@ -10,6 +10,8 @@ Reproducible research material for Chapter 3 of my PhD dissetation, whose conten
 
 The final version of this article (2026) is available at:
 >
+> _Biometrical Journal_ **68** (2026), e70150
+>
 >https://doi.org/10.1002/bimj.70150
 >
 >https://arxiv.org/abs/2012.05285v3
