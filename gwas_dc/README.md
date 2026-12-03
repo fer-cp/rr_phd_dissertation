@@ -4,7 +4,9 @@ Reproducible research material for Chapter 4 of my PhD dissetation, whose conten
 
 >_A generalized distance covariance framework for genome-wide association studies_
 >
->(to be made available online sometime in 2024).
+>https://arxiv.org/abs/2501.02403v1
+>
+>(last updated: 2025)
 
 Joint work with:
 * [Dominic Edelmann](https://www.dkfz.de/en/biostatistics/staff/edelmann.html), DKFZ, Heidelberg, Germany;
