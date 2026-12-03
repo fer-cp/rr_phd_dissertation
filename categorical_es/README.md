@@ -4,9 +4,16 @@ Reproducible research material for Chapter 5 of my PhD dissetation, whose conten
 
 >_Tests for categorical data beyond Pearson: A distance covariance and energy distance approach_
 >
->https://arxiv.org/abs/2403.12711
+>https://arxiv.org/abs/2403.12711v1
 >
 >(last updated: 2024).
+
+The final version of this article is available at:
+> _Biometrical Journal_ **68** (2026), e70129
+>
+> https://doi.org/10.1002/bimj.70129
+>
+> https://arxiv.org/abs/2403.12711v2
 
 Joint work with:
 * [Javier Costas](http://xeneticapsiquiatrica.narede.gl/psychiatric-genetics/group-leader.html), IDIS, Santiago de Compostela, Spain;
