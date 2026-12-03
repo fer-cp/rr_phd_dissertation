@@ -8,7 +8,7 @@ Reproducible research material for Chapter 3 of my PhD dissetation, whose conten
 >
 >(last updated: 2023).
 
-The final version of this article (2026) is available at:
+The final version of this article is available at:
 >
 > _Biometrical Journal_ **68** (2026), e70150
 >
